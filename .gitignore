@@ -1,0 +1,19 @@
+# Node/JS
+node_modules/
+npm-debug.log*
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env/Secrets
+.env
+.env.*
+
+# Local data (runtime state)
+data/accounts.json
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,54 @@
+:root{--bg:#0b0f1a;--panel:#12182a;--muted:#7a86a9;--text:#e6eaf5;--accent:#7c5cff;--accent-2:#3a8ffd;--positive:#22c55e;--negative:#ef4444}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:linear-gradient(180deg,#0b0f1a 0%,#0f1325 60%,#0b0f1a 100%);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.app{display:grid;grid-template-columns:280px 1fr;min-height:100vh}
+.sidebar{background:rgba(18,24,42,.8);backdrop-filter:saturate(180%) blur(12px);border-right:1px solid rgba(122,134,169,.12);padding:24px 16px;display:flex;flex-direction:column;gap:24px}
+.brand{font-weight:700;font-size:20px;letter-spacing:.6px}
+.nav{display:flex;flex-direction:column;gap:8px}
+.nav-item{padding:10px 12px;border-radius:10px;text-decoration:none;color:var(--muted);transition:.2s background,.2s color}
+.nav-item:hover{background:rgba(124,92,255,.1);color:var(--text)}
+.nav-item.active{background:rgba(124,92,255,.18);color:var(--text)}
+.main{padding:24px}
+.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.search input{width:340px;max-width:50vw;background:rgba(255,255,255,.06);border:1px solid rgba(122,134,169,.16);border-radius:10px;padding:10px 12px;color:var(--text)}
+.actions{display:flex;align-items:center;gap:12px}
+.btn{background:rgba(255,255,255,.08);color:var(--text);border:1px solid rgba(122,134,169,.18);border-radius:10px;padding:10px 14px;cursor:pointer}
+.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));border:none}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#2b2f47,#1b1f33);display:flex;align-items:center;justify-content:center;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
+.stat{background:linear-gradient(180deg,rgba(124,92,255,.18),rgba(58,143,253,.18));border:1px solid rgba(122,134,169,.18);border-radius:16px;padding:16px 18px}
+.stat-label{color:var(--muted);font-weight:500}
+.stat-value{font-size:24px;font-weight:700;margin-top:6px}
+.stat-sub{color:var(--muted);margin-top:6px}
+.grid{display:grid;grid-template-columns:2fr 1.5fr;gap:16px}
+.panel{background:rgba(18,24,42,.72);border:1px solid rgba(122,134,169,.18);border-radius:16px;padding:16px}
+.panel-title{font-weight:600;margin-bottom:12px}
+.account-list{display:flex;flex-direction:column;gap:10px}
+.account{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.04);border:1px solid rgba(122,134,169,.16);border-radius:12px;padding:12px}
+.account-meta{display:flex;flex-direction:column}
+.account-name{font-weight:600}
+.account-number{color:var(--muted)}
+.account-balance{font-weight:700}
+.cards-panel .card-list{display:grid;grid-template-columns:1fr;gap:12px}
+.bank-card{height:180px;border-radius:18px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(122,134,169,.2)}
+.bank-card.purple{background:radial-gradient(120% 120% at 0% 0%,#7c5cff 0%,#3a8ffd 55%,#1b1f33 100%)}
+.bank-card.dark{background:radial-gradient(120% 120% at 100% 0%,#2b2f47 0%,#1b1f33 60%,#0b0f1a 100%)}
+.card-row{display:flex;align-items:center;justify-content:space-between}
+.card-chip{width:36px;height:26px;border-radius:6px;background:linear-gradient(135deg,#ffd27a,#ff9d73)}
+.card-logo{font-weight:700;letter-spacing:.8px}
+.card-number{font-size:20px;font-weight:700;letter-spacing:2px}
+.card-holder{font-weight:600}
+.card-exp{color:var(--muted)}
+.transactions .tx-list{display:flex;flex-direction:column;gap:10px}
+.tx{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.04);border:1px solid rgba(122,134,169,.16);border-radius:12px;padding:12px}
+.tx-title{font-weight:600}
+.tx-sub{color:var(--muted)}
+.tx-amt{font-weight:700}
+.tx-amt.positive{color:var(--positive)}
+.tx-amt.negative{color:var(--negative)}
+.transfers .transfer-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.transfer-form .form-row{display:flex;flex-direction:column;gap:6px}
+.transfer-form input,.transfer-form select{background:rgba(255,255,255,.06);border:1px solid rgba(122,134,169,.16);border-radius:10px;padding:10px 12px;color:var(--text)}
+.transfer-form .btn{grid-column:span 2}
+@media (max-width: 1024px){.app{grid-template-columns:1fr}.sidebar{display:none}.cards{grid-template-columns:1fr;gap:12px}.grid{grid-template-columns:1fr}}
